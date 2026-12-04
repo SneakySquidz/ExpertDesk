@@ -4,8 +4,8 @@ const FX_RATES = {
   "source": "European Commission — InforEuro monthly accounting rates",
   "url": "https://commission.europa.eu/funding-and-tenders/procedures-guidelines-tenders/information-contractors-and-beneficiaries/exchange-rate-inforeuro_en",
   "year": 2026,
-  "month": 11,
-  "fetchedAt": "2026-11-06T10:40:09Z",
+  "month": 12,
+  "fetchedAt": "2026-12-04T06:41:00Z",
   "rates": {
     "EUR": {
       "value": 1,
@@ -13,237 +13,237 @@ const FX_RATES = {
       "country": "Belgium"
     },
     "CZK": {
-      "value": 24.336,
+      "value": 24.435,
       "currency": "Czech koruna",
       "country": "Czechia"
     },
     "DKK": {
-      "value": 7.4736,
+      "value": 7.4737,
       "currency": "Danish krone",
       "country": "Denmark"
     },
     "HUF": {
-      "value": 365.95,
+      "value": 369.73,
       "currency": "Hungarian forint",
       "country": "Hungary"
     },
     "PLN": {
-      "value": 4.3938,
+      "value": 4.4678,
       "currency": "Polish zloty",
       "country": "Poland"
     },
     "RON": {
-      "value": 5.3441,
+      "value": 5.3437,
       "currency": "Romanian Leu",
       "country": "Romania"
     },
     "SEK": {
-      "value": 10.9995,
+      "value": 11.208,
       "currency": "Swedish krona",
       "country": "Sweden"
     },
     "AUD": {
-      "value": 1.5842,
+      "value": 1.6431,
       "currency": "Australian dollar",
       "country": "Australia"
     },
     "BRL": {
-      "value": 5.9563,
+      "value": 6.0246,
       "currency": "Brazilian real",
       "country": "Brazil"
     },
     "CAD": {
-      "value": 1.5577,
+      "value": 1.5608,
       "currency": "Canadian dollar",
       "country": "Canada"
     },
     "CNY": {
-      "value": 7.4144,
+      "value": 7.2912,
       "currency": "Chinese Yuan Renminbi",
       "country": "China"
     },
     "HKD": {
-      "value": 8.733,
+      "value": 8.5774,
       "currency": "Hong Kong dollar",
       "country": "Hong Kong"
     },
     "ISK": {
-      "value": 135.8,
+      "value": 137.2,
       "currency": "Iceland króna",
       "country": "Iceland"
     },
     "INR": {
-      "value": 106.0345,
+      "value": 101.904,
       "currency": "Indian rupee",
       "country": "India"
     },
     "IDR": {
-      "value": 20193.16,
+      "value": 20136.83,
       "currency": "Indonesian rupiah",
       "country": "Indonesia"
     },
     "ILS": {
-      "value": 3.468,
+      "value": 3.6261,
       "currency": "New Israeli shekel",
       "country": "Israel"
     },
     "JPY": {
-      "value": 175.92,
+      "value": 174.81,
       "currency": "Japanese yen",
       "country": "Japan"
     },
     "MYR": {
-      "value": 4.5182,
+      "value": 4.517,
       "currency": "Malaysian ringgit",
       "country": "Malaysia"
     },
     "MXN": {
-      "value": 20.8661,
+      "value": 21.3794,
       "currency": "Mexican peso",
       "country": "Mexico"
     },
     "NZD": {
-      "value": 1.9817,
+      "value": 1.999,
       "currency": "New Zealand dollar",
       "country": "New Zealand"
     },
     "NOK": {
-      "value": 10.3315,
+      "value": 10.685,
       "currency": "Norwegian krone",
       "country": "Norway"
     },
     "PHP": {
-      "value": 71.052,
+      "value": 69.828,
       "currency": "Philippine piso",
       "country": "Philippines"
     },
     "RUB": {
-      "value": 90.166,
+      "value": 90.02805,
       "currency": "Russian ruble",
       "country": "Russia"
     },
     "SGD": {
-      "value": 1.4265,
+      "value": 1.4132,
       "currency": "Singapore dollar",
       "country": "Singapore"
     },
     "ZAR": {
-      "value": 18.5218,
+      "value": 18.9949,
       "currency": "South African rand",
       "country": "South Africa"
     },
     "KRW": {
-      "value": 1488.4,
+      "value": 1462.65,
       "currency": "South Korean won",
       "country": "South Korea"
     },
     "CHF": {
-      "value": 0.9222,
+      "value": 0.9157,
       "currency": "Swiss franc",
       "country": "Switzerland"
     },
     "THB": {
-      "value": 37.569,
+      "value": 37.177,
       "currency": "Thai baht",
       "country": "Thailand"
     },
     "TRY": {
-      "value": 55.4691,
+      "value": 55.6474,
       "currency": "Turkish lira",
       "country": "Turkey"
     },
     "GBP": {
-      "value": 0.83578,
+      "value": 0.83504,
       "currency": "Pound sterling",
       "country": "United Kingdom"
     },
     "USD": {
-      "value": 1.113,
+      "value": 1.0957,
       "currency": "United States dollar",
       "country": "United States"
     },
     "AFN": {
-      "value": 72.535,
+      "value": 73.46,
       "currency": "Afghan afghani",
       "country": "Afghanistan"
     },
     "ALL": {
-      "value": 90.85,
+      "value": 89.795,
       "currency": "Albanian lek",
       "country": "Albania"
     },
     "DZD": {
-      "value": 150.8035,
+      "value": 150.4655,
       "currency": "Algerian dinar",
       "country": "Algeria"
     },
     "AOA": {
-      "value": 1025.835,
+      "value": 1008.82,
       "currency": "Angolan kwanza",
       "country": "Angola"
     },
     "ARS": {
-      "value": 1715.96775,
+      "value": 1754.48963,
       "currency": "Argentine peso",
       "country": "Argentina"
     },
     "AMD": {
-      "value": 398.7,
+      "value": 394.5,
       "currency": "Armenian dram",
       "country": "Armenia"
     },
     "AWG": {
-      "value": 2.01453,
+      "value": 1.98322,
       "currency": "Aruban florin",
       "country": "Aruba"
     },
     "AZN": {
-      "value": 1.8921,
+      "value": 1.86269,
       "currency": "Azerbaijan Manat",
       "country": "Azerbaijan"
     },
     "BSD": {
-      "value": 1.113,
+      "value": 1.0957,
       "currency": "Bahamian dollar",
       "country": "Bahamas (the)"
     },
     "BHD": {
-      "value": 0.41999,
+      "value": 0.41311,
       "currency": "Bahraini dinar",
       "country": "Bahrain"
     },
     "BDT": {
-      "value": 138.2346,
+      "value": 137.40078,
       "currency": "Bangladeshi taka",
       "country": "Bangladesh"
     },
     "BBD": {
-      "value": 2.24169,
+      "value": 2.20685,
       "currency": "Barbados dollar",
       "country": "Barbados"
     },
     "BYN": {
-      "value": 3.28295,
+      "value": 3.2927,
       "currency": "Belarussian rouble",
       "country": "Belarus"
     },
     "BZD": {
-      "value": 2.23847,
+      "value": 2.20367,
       "currency": "Belize dollar",
       "country": "Belize"
     },
     "BMD": {
-      "value": 1.113,
+      "value": 1.0957,
       "currency": "Bermudian dollar",
       "country": "Bermuda"
     },
     "BTN": {
-      "value": 106.0345,
+      "value": 101.904,
       "currency": "Bhutanese ngultrum",
       "country": "Bhutan"
     },
     "BOB": {
-      "value": 13.35044,
+      "value": 12.98952,
       "currency": "Bolivian boliviano",
       "country": "Bolivia"
     },
@@ -253,22 +253,22 @@ const FX_RATES = {
       "country": "Bosnia and Herzegovina"
     },
     "BWP": {
-      "value": 15.37409,
+      "value": 15.61414,
       "currency": "Botswana pula",
       "country": "Botswana"
     },
     "BND": {
-      "value": 1.4292,
+      "value": 1.4155,
       "currency": "Brunei dollar",
       "country": "Brunei"
     },
     "BIF": {
-      "value": 3346.872,
+      "value": 3295.836,
       "currency": "Burundi franc",
       "country": "Burundi"
     },
     "KHR": {
-      "value": 4578.5,
+      "value": 4476,
       "currency": "Cambodian riel",
       "country": "Cambodia"
     },
@@ -278,17 +278,17 @@ const FX_RATES = {
       "country": "Cape Verde"
     },
     "KYD": {
-      "value": 0.92379,
+      "value": 0.90943,
       "currency": "Cayman Islands dollar",
       "country": "Cayman Islands"
     },
     "CLP": {
-      "value": 1099.46036,
+      "value": 1140.24021,
       "currency": "Chilean peso",
       "country": "Chile"
     },
     "COP": {
-      "value": 3518.71611,
+      "value": 3889.40629,
       "currency": "Colombian peso",
       "country": "Colombia"
     },
@@ -298,237 +298,237 @@ const FX_RATES = {
       "country": "Comoros"
     },
     "CDF": {
-      "value": 2581.595,
+      "value": 2545.355,
       "currency": "Congolese franc",
       "country": "Congo (Democratic Republic of)"
     },
     "CRC": {
-      "value": 506.12006,
+      "value": 486.46341,
       "currency": "Costa Rican colón",
       "country": "Costa Rica"
     },
     "CUP": {
-      "value": 26.7696,
+      "value": 26.3256,
       "currency": "Cuban peso",
       "country": "Cuba"
     },
     "XCG": {
-      "value": 1.99227,
+      "value": 1.9613,
       "currency": "Caribbean Guilder",
       "country": "Curaçao"
     },
     "DJF": {
-      "value": 198.19748,
+      "value": 195.11678,
       "currency": "Djibouti franc",
       "country": "Djibouti"
     },
     "DOP": {
-      "value": 67.281,
+      "value": 65.68245,
       "currency": "Dominican peso",
       "country": "Dominican Republic"
     },
     "EGP": {
-      "value": 62.48472,
+      "value": 60.13207,
       "currency": "Egyptian pound",
       "country": "Egypt"
     },
     "ERN": {
-      "value": 16.77848,
+      "value": 16.51768,
       "currency": "Eritrean nakfa",
       "country": "Eritrea"
     },
     "SZL": {
-      "value": 18.5218,
+      "value": 18.9949,
       "currency": "Swazi lilangeni",
       "country": "Eswatini"
     },
     "ETB": {
-      "value": 180.133,
+      "value": 177.656,
       "currency": "Ethiopian birr",
       "country": "Ethiopia"
     },
     "FKP": {
-      "value": 0.83578,
+      "value": 0.83504,
       "currency": "Falkland Islands pound",
       "country": "Falkland Islands"
     },
     "FJD": {
-      "value": 2.49895,
+      "value": 2.51668,
       "currency": "Fiji dollar",
       "country": "Fiji"
     },
     "GMD": {
-      "value": 83.265,
+      "value": 82.045,
       "currency": "Gambian dalasi",
       "country": "Gambia (the)"
     },
     "GEL": {
-      "value": 2.8908,
+      "value": 2.84045,
       "currency": "Georgian lari",
       "country": "Georgia"
     },
     "GHS": {
-      "value": 12.98325,
+      "value": 13.0147,
       "currency": "Ghana cedi",
       "country": "Ghana"
     },
     "GIP": {
-      "value": 0.83578,
+      "value": 0.83504,
       "currency": "Gibraltar pound",
       "country": "Gibraltar"
     },
     "GTQ": {
-      "value": 8.50889,
+      "value": 8.37717,
       "currency": "Guatemalan quetzal",
       "country": "Guatemala"
     },
     "GNF": {
-      "value": 9872.415,
+      "value": 9729.505,
       "currency": "Guinean franc",
       "country": "Guinea"
     },
     "GYD": {
-      "value": 233.8,
+      "value": 229.45,
       "currency": "Guyana dollar",
       "country": "Guyana"
     },
     "HTG": {
-      "value": 145.9143,
+      "value": 143.75836,
       "currency": "Haitian gourde",
       "country": "Haiti"
     },
     "HNL": {
-      "value": 29.87993,
+      "value": 29.45647,
       "currency": "Honduran lempira",
       "country": "Honduras"
     },
     "IRR": {
-      "value": 2075355.45,
+      "value": 2139198.6606,
       "currency": "Iranian rial",
       "country": "Iran"
     },
     "IQD": {
-      "value": 1458.03,
+      "value": 1435.367,
       "currency": "Iraqi dinar",
       "country": "Iraq"
     },
     "JMD": {
-      "value": 177.08105,
+      "value": 173.1514,
       "currency": "Jamaican dollar",
       "country": "Jamaica"
     },
     "JOD": {
-      "value": 0.78912,
+      "value": 0.77685,
       "currency": "Jordanian dinar",
       "country": "Jordan"
     },
     "KZT": {
-      "value": 508.29,
+      "value": 501.57,
       "currency": "Kazakhstani tenge",
       "country": "Kazakhstan"
     },
     "KES": {
-      "value": 145,
+      "value": 142.985,
       "currency": "Kenyan shilling",
       "country": "Kenya"
     },
     "KWD": {
-      "value": 0.34319,
+      "value": 0.33846,
       "currency": "Kuwaiti dinar",
       "country": "Kuwait"
     },
     "KGS": {
-      "value": 97.36118,
+      "value": 95.84236,
       "currency": "Kyrgyzstani som",
       "country": "Kyrgyzstan"
     },
     "LAK": {
-      "value": 25138.35,
+      "value": 24737.855,
       "currency": "Lao kip",
       "country": "Laos"
     },
     "LBP": {
-      "value": 99669.15,
+      "value": 98119.935,
       "currency": "Lebanese pound",
       "country": "Lebanon"
     },
     "LSL": {
-      "value": 18.5218,
+      "value": 18.9949,
       "currency": "Lesotho loti",
       "country": "Lesotho"
     },
     "LRD": {
-      "value": 189.21,
+      "value": 179.6948,
       "currency": "Liberian dollar",
       "country": "Liberia"
     },
     "LYD": {
-      "value": 7.1751,
+      "value": 7.1105,
       "currency": "Libyan dinar",
       "country": "Libya"
     },
     "MOP": {
-      "value": 8.99861,
+      "value": 8.85106,
       "currency": "Macanese pataca",
       "country": "Macau"
     },
     "MGA": {
-      "value": 5125,
+      "value": 5039,
       "currency": "Malagasy ariary",
       "country": "Madagascar"
     },
     "MWK": {
-      "value": 1933.73885,
+      "value": 1901.66595,
       "currency": "Malawi kwacha",
       "country": "Malawi"
     },
     "MVR": {
-      "value": 17.20698,
+      "value": 16.93952,
       "currency": "Maldivian rufiyaa",
       "country": "Maldives"
     },
     "MRU": {
-      "value": 45.05695,
+      "value": 44.7866,
       "currency": "Mauritanian ouguiya",
       "country": "Mauritania"
     },
     "MUR": {
-      "value": 53.05,
+      "value": 51.435,
       "currency": "Mauritian rupee",
       "country": "Mauritius"
     },
     "MDL": {
-      "value": 20.06,
+      "value": 20.145,
       "currency": "Moldovan leu",
       "country": "Moldova"
     },
     "MNT": {
-      "value": 4009.026,
+      "value": 3957.6684,
       "currency": "Mongolian Tugrik",
       "country": "Mongolia"
     },
     "MAD": {
-      "value": 10.98365,
+      "value": 10.98545,
       "currency": "Moroccan dirham",
       "country": "Morocco"
     },
     "MZN": {
-      "value": 70.94,
+      "value": 69.755,
       "currency": "Mozambique Metical",
       "country": "Mozambique"
     },
     "MMK": {
-      "value": 4435.305,
+      "value": 5040.22,
       "currency": "Myanmar Kyat",
       "country": "Myanmar"
     },
     "NAD": {
-      "value": 18.5218,
+      "value": 18.9949,
       "currency": "Namibian dollar",
       "country": "Namibia"
     },
     "NPR": {
-      "value": 169.94235,
+      "value": 162.26445,
       "currency": "Nepalese rupee",
       "country": "Nepal"
     },
@@ -538,67 +538,67 @@ const FX_RATES = {
       "country": "New Caledonia"
     },
     "NIO": {
-      "value": 40.9584,
+      "value": 40.32176,
       "currency": "Nicaraguan córdoba",
       "country": "Nicaragua"
     },
     "NGN": {
-      "value": 1528.55,
+      "value": 1493.6,
       "currency": "Nigerian naira",
       "country": "Nigeria"
     },
     "MKD": {
-      "value": 61.66,
+      "value": 61.505,
       "currency": "Macedonian denar",
       "country": "North Macedonia"
     },
     "OMR": {
-      "value": 0.42852,
+      "value": 0.42186,
       "currency": "Omani rial",
       "country": "Oman"
     },
     "PKR": {
-      "value": 308.509,
+      "value": 303.238,
       "currency": "Pakistan rupee",
       "country": "Pakistan"
     },
     "PAB": {
-      "value": 1.113,
+      "value": 1.0957,
       "currency": "Panamanian balboa",
       "country": "Panama"
     },
     "PGK": {
-      "value": 4.98433,
+      "value": 4.93114,
       "currency": "Papua New Guinean kina",
       "country": "Papua New Guinea"
     },
     "PYG": {
-      "value": 6520.5105,
+      "value": 7058.32957,
       "currency": "Paraguayan guaraní",
       "country": "Paraguay"
     },
     "PEN": {
-      "value": 3.83785,
+      "value": 3.80449,
       "currency": "Peruvian sol",
       "country": "Peru"
     },
     "QAR": {
-      "value": 4.05132,
+      "value": 3.98835,
       "currency": "Qatari riyal",
       "country": "Qatar"
     },
     "RWF": {
-      "value": 1646.565,
+      "value": 1621.09,
       "currency": "Rwandan franc",
       "country": "Rwanda"
     },
     "SHP": {
-      "value": 0.83578,
+      "value": 0.83504,
       "currency": "Saint Helena pound",
       "country": "Saint Helena"
     },
     "WST": {
-      "value": 3.0535,
+      "value": 3.07522,
       "currency": "Samoan tala",
       "country": "Samoa"
     },
@@ -608,72 +608,72 @@ const FX_RATES = {
       "country": "Sao Tome and Príncipe"
     },
     "SAR": {
-      "value": 4.1767,
+      "value": 4.11024,
       "currency": "Saudi riyal",
       "country": "Saudi Arabia"
     },
     "RSD": {
-      "value": 117.52,
+      "value": 117.63,
       "currency": "Serbian Dinar",
       "country": "Serbia (Republic of)"
     },
     "SCR": {
-      "value": 16.61,
+      "value": 15.2788,
       "currency": "Seychellois rupee",
       "country": "Seychelles"
     },
     "SLE": {
-      "value": 25.21924,
+      "value": 24.81761,
       "currency": "Sierra Leonean leone",
       "country": "Sierra Leone"
     },
     "SBD": {
-      "value": 8.87543,
+      "value": 8.85765,
       "currency": "Solomon Islands dollar",
       "country": "Solomon Islands"
     },
     "SOS": {
-      "value": 637.45,
+      "value": 626.88,
       "currency": "Somali shilling",
       "country": "Somalia"
     },
     "SSP": {
-      "value": 6429.96706,
+      "value": 6520.67144,
       "currency": "South Sudanese pound",
       "country": "South Sudan"
     },
     "LKR": {
-      "value": 370.8705,
+      "value": 365.2675,
       "currency": "Sri Lankan rupee",
       "country": "Sri Lanka"
     },
     "SDG": {
-      "value": 7394.6614,
+      "value": 9214.425,
       "currency": "Sudanese Pound",
       "country": "Sudan"
     },
     "SRD": {
-      "value": 41.95676,
+      "value": 41.08985,
       "currency": "Surinam dollar",
       "country": "Suriname"
     },
     "SYP": {
-      "value": 136,
+      "value": 133.34,
       "currency": "Syrian pound",
       "country": "Syria"
     },
     "TWD": {
-      "value": 36.1256,
+      "value": 36.14835,
       "currency": "New Taiwan dollar",
       "country": "Taiwan"
     },
     "TJS": {
-      "value": 10.26743,
+      "value": 10.16262,
       "currency": "Tajikistani somoni",
       "country": "Tajikistan"
     },
     "TZS": {
-      "value": 2950.24,
+      "value": 2950.665,
       "currency": "Tanzanian shilling",
       "country": "Tanzania"
     },
@@ -683,77 +683,77 @@ const FX_RATES = {
       "country": "Tonga"
     },
     "TTD": {
-      "value": 7.57095,
+      "value": 7.4481,
       "currency": "Trinidad and Tobago dollar",
       "country": "Trinidad and Tobago"
     },
     "TND": {
-      "value": 3.36405,
+      "value": 3.3449,
       "currency": "Tunisian dinar",
       "country": "Tunisia"
     },
     "TMT": {
-      "value": 3.8955,
+      "value": 3.83495,
       "currency": "Turkmenistan manat",
       "country": "Turkmenistan"
     },
     "UGX": {
-      "value": 4891,
+      "value": 4727.5,
       "currency": "Ugandan shilling",
       "country": "Uganda"
     },
     "UAH": {
-      "value": 50.69565,
+      "value": 49.43048,
       "currency": "Ukrainian hryvnia",
       "country": "Ukraine"
     },
     "AED": {
-      "value": 4.09675,
+      "value": 4.02855,
       "currency": "United Arab Emirates dirham",
       "country": "United Arab Emirates"
     },
     "UYU": {
-      "value": 44.77043,
+      "value": 44.61143,
       "currency": "Uruguayan peso",
       "country": "Uruguay"
     },
     "UZS": {
-      "value": 13349.322,
+      "value": 13135.13107,
       "currency": "Uzbekistan sum",
       "country": "Uzbekistan"
     },
     "VUV": {
-      "value": 130.78,
+      "value": 132.365,
       "currency": "Vanuatu vatu",
       "country": "Vanuatu"
     },
     "VES": {
-      "value": 988.0989,
+      "value": 1013.74301,
       "currency": "Venezuelan bolivar soberano",
       "country": "Venezuela"
     },
     "VND": {
-      "value": 28778.2845,
+      "value": 28304.67025,
       "currency": "Vietnamese dong",
       "country": "Vietnam"
     },
     "YER": {
-      "value": 593.7855,
+      "value": 584.55595,
       "currency": "Yemeni rial",
       "country": "Yemen"
     },
     "ZMW": {
-      "value": 22.7654,
+      "value": 22.7991,
       "currency": "Zambian Kwacha",
       "country": "Zambia"
     },
     "ZIG": {
-      "value": 29.6117,
+      "value": 29.26653,
       "currency": "Zimbabwean gold",
       "country": "Zimbabwe"
     },
     "XCD": {
-      "value": 3.01623,
+      "value": 2.96935,
       "currency": "East Caribbean dollar",
       "country": "Antigua and Barbuda"
     },
